@@ -1,4 +1,4 @@
-**btc-ckpool-solo** Forked from https://bitbucket.org/ckolivas/ckpool-solo/, support low hashrate device, for example, [NMMiner](https://github.com/NMminer1024/NMMiner) and NerdMiner devices; add custom difficulty with "d=xxxx" in password
+51a9860bb83e2c8564a304a96a958a19a25f9991**btc-ckpool-solo** Forked from https://bitbucket.org/ckolivas/ckpool-solo/, support low hashrate device, for example, [NMMiner](https://github.com/NMminer1024/NMMiner) and NerdMiner devices; add custom difficulty with "d=xxxx" in password
 
 ---
 CKPOOL + CKPROXY + libckpool by Con Kolivas
